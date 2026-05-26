@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;750&family=Noto+Serif+SC:wght@400;600;750&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Noto Serif SC", Georgia, Cambria, serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Clean Minimalism Color Palette */
+  --color-warm-bg: #F9F8F5;
+  --color-warm-dark: #2C3E2D;
+  --color-warm-sage: #8A9A8B;
+  --color-warm-accent: #4A5D4B;
+  --color-warm-panel: #F2F1EC;
+  --color-warm-border: #E8E6DF;
+  --color-warm-badge: #E8E9E4;
+}
+
+/* Custom smooth animation class overrides if needed */
+.animate-spin-slow {
+  animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Clean Minimal Scrollbar overrides for list screens */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8E6DF;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8A9A8B;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "海口人民公园导览",
+  "description": "一个设计精美的海口人民公园十页沉浸式导览网站，包含历史古迹、百年榕荫、双湖映碧等十大板块的精彩图文、流畅交互动画、线路规划和留言互动。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
